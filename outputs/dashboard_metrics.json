@@ -1,0 +1,61 @@
+{
+  "total_queries": 100,
+  "category_percentage_distribution": {
+    "General Inquiry": 24.0,
+    "Product Complaint": 18.0,
+    "Delivery Delay": 15.0,
+    "Order Status": 15.0,
+    "Refund Request": 14.0,
+    "Payment Issue": 14.0
+  },
+  "most_common_customer_problems": [
+    {
+      "issue_type": "General Inquiry",
+      "query_count": 24,
+      "query_percent": 24.0
+    },
+    {
+      "issue_type": "Product Complaint",
+      "query_count": 18,
+      "query_percent": 18.0
+    },
+    {
+      "issue_type": "Delivery Delay",
+      "query_count": 15,
+      "query_percent": 15.0
+    },
+    {
+      "issue_type": "Order Status",
+      "query_count": 15,
+      "query_percent": 15.0
+    },
+    {
+      "issue_type": "Refund Request",
+      "query_count": 14,
+      "query_percent": 14.0
+    }
+  ],
+  "weekly_query_trend_proxy": {
+    "Week-1": 7,
+    "Week-2": 7,
+    "Week-3": 7,
+    "Week-4": 7,
+    "Week-5": 7,
+    "Week-6": 7,
+    "Week-7": 7,
+    "Week-8": 7,
+    "Week-9": 7,
+    "Week-10": 7,
+    "Week-11": 7,
+    "Week-12": 7,
+    "Week-13": 7,
+    "Week-14": 7,
+    "Week-15": 2
+  },
+  "monthly_query_trend_proxy": {
+    "Month-1": 30,
+    "Month-2": 30,
+    "Month-3": 30,
+    "Month-4": 10
+  }
+}
