@@ -1,6 +1,6 @@
 """
 =============================================================
-  AI Customer Intelligence System
+  AI-Customer-Service-Agent
   PHASE 5: Hybrid Classifier — Model Implementation
 =============================================================
   Architecture:

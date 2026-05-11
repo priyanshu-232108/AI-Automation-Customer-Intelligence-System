@@ -1,5 +1,5 @@
 """
-AI Customer Intelligence System — Phase 7: Dashboard
+AI-Customer-Service-Agent — Phase 7: Dashboard
 
 Reads `data/predictions.csv` produced by `model/classifier.py` and generates:
 - `outputs/dashboard_metrics.json` (submission-friendly metrics)
@@ -253,4 +253,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

@@ -1,6 +1,6 @@
 """
 =============================================================
-  AI Customer Intelligence System
+  AI-Customer-Service-Agent
   PHASE 6: Automation Logic — Response Engine
 =============================================================
   Handles:

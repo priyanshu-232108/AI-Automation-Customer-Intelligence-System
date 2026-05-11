@@ -1,4 +1,4 @@
-# AI Automation & Customer Intelligence — Workflow Architecture (Phase 8)
+# AI-Customer-Service-Agent — Workflow Architecture (Phase 8)
 
 ## System Goal
 Classify incoming customer queries into predefined issue categories and automatically route them into:
@@ -96,4 +96,3 @@ The system also assigns SLA expectations, supports FAQ-assisted replies, and rec
 - Dashboard artifacts:
   - `outputs/dashboard_metrics.json`
   - `outputs/dashboard.html`
-

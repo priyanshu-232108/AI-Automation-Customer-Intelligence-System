@@ -1,4 +1,4 @@
-# AI Automation & Customer Intelligence System — Task Tracker
+# AI-Customer-Service-Agent — Task Tracker
 
 ## PHASE 1: Requirement Understanding
 - [x] Explain problem in simple terms

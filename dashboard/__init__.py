@@ -1,4 +1,3 @@
 """
-Dashboard package for the AI Customer Intelligence System.
+Dashboard package for AI-Customer-Service-Agent.
 """
-

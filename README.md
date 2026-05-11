@@ -1,4 +1,4 @@
-# AI Automation & Customer Intelligence System
+# AI-Customer-Service-Agent
 
 An end-to-end AI-driven customer support automation project for e-commerce support operations.
 
