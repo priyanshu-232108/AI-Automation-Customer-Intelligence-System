@@ -1,6 +1,6 @@
-# AI Automation & Customer Intelligence System
+# AI-Customer-Service-Agent
 
-An end-to-end AI-driven customer support automation project for e-commerce support operations.
+An end-to-end AI-Customer-Service-Agent project for e-commerce support operations.
 
 This project demonstrates how to:
 - classify incoming customer queries into issue categories,
